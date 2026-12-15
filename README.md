@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/purple/stats.svg" alt="3+ years automating real operations. YC W21 startup experience. US, UK and EU timezone overlap." width="100%">
+  <img src="assets/purple/stats-unicorn.svg" alt="3+ years automating real operations. YC W21 + Unicorn startup experience. US, UK and EU timezone overlap." width="100%">
 </p>
 
 <p align="center">
