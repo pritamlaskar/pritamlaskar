@@ -23,7 +23,7 @@
 <br>
 
 <p align="center">
-  <img src="assets/industrial/toolkit.svg" alt="Toolkit: industrial graphic design, prompt engineering, automation, AI and digital strategy, data and reporting." width="100%">
+  <img src="assets/industrial/toolkit-full.svg" alt="Toolkit: industrial graphic design, prompt engineering, automation, AI and digital strategy, web design and front end, backend, CMS and e-commerce, data and reporting." width="100%">
 </p>
 
 <br>
