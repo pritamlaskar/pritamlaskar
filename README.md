@@ -1,41 +1,41 @@
 <p align="center">
-  <a href="https://pritamlaskar.github.io"><img src="assets/purple/banner.svg" alt="Pritam Laskar. I use AI and automation to take repetitive work off your team." width="100%"></a>
+  <a href="https://pritamlaskar.github.io"><img src="assets/industrial/hero-industrial.svg" alt="Pritam Laskar. Technical social content for industrial brands, designed to be accurate. HVAC, refrigeration and industrial." width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="assets/purple/stats-unicorn.svg" alt="3+ years automating real operations. YC W21 + Unicorn startup experience. US, UK and EU timezone overlap." width="100%">
+  <img src="assets/industrial/stats-industrial.svg" alt="Focus: HVAC and refrigeration. 60+ graphics for RSG, September to November 2026. US, UK and EU timezone overlap." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://calendly.com/itspmlaskar/get-to-know-call"><img src="assets/purple/btn-book.svg" alt="Book a free call" height="42"></a>
+  <a href="https://calendly.com/itspmlaskar/get-to-know-call"><img src="assets/industrial/btn-book-call.svg" alt="Book a free call" height="42"></a>
   &nbsp;
-  <a href="https://pritamlaskar.github.io"><img src="assets/purple/btn-site.svg" alt="Portfolio" height="42"></a>
+  <a href="https://pritamlaskar.github.io/#rsg"><img src="assets/industrial/btn-client-work.svg" alt="Client work" height="42"></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/pritamlaskar/"><img src="assets/purple/btn-linkedin.svg" alt="LinkedIn" height="42"></a>
+  <a href="https://www.linkedin.com/in/pritamlaskar/"><img src="assets/industrial/btn-linkedin-profile.svg" alt="LinkedIn" height="42"></a>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="assets/purple/before-after.svg" alt="A typical Monday, before and after automation." width="100%">
-</p>
-
-<br>
-
-<p align="center">
-  <img src="assets/purple/stack.svg" alt="Stack: AI and automation, data engineering, backend, frontend, CMS, e-commerce, sales integrations, design." width="100%">
+  <img src="assets/industrial/disciplines.svg" alt="Four disciplines: industrial graphic designer, prompt engineer, automation specialist, AI and digital strategy." width="100%">
 </p>
 
 <br>
 
 <p align="center">
-  <img src="assets/purple/experience.svg" alt="Experience: Crimson Education, Weekday (YC W21), Tesco Ireland, Centra, United Nations Volunteers." width="100%">
+  <img src="assets/industrial/toolkit.svg" alt="Toolkit: industrial graphic design, prompt engineering, automation, AI and digital strategy, data and reporting." width="100%">
 </p>
 
 <br>
 
 <p align="center">
-  <a href="https://calendly.com/itspmlaskar/get-to-know-call"><img src="assets/purple/cta.svg" alt="Not sure what to automate? Let's find out. Book a free 30 minute call." width="100%"></a>
+  <img src="assets/industrial/experience-industrial.svg" alt="Experience: RSG, Crimson Education, Weekday (YC W21), Tesco Ireland, United Nations Volunteers." width="100%">
 </p>
 
-<p align="center"><sub>Humans decide. Machines do the doing.</sub></p>
+<br>
+
+<p align="center">
+  <a href="https://calendly.com/itspmlaskar/get-to-know-call"><img src="assets/industrial/cta-industrial.svg" alt="Have a product line to explain? Let's talk. Book a free 15 minute call." width="100%"></a>
+</p>
+
+<p align="center"><sub>Made by hand. Checked by me.</sub></p>
