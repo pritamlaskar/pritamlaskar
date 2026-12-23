@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://pritamlaskar.github.io"><img src="assets/v2/hero-automation.svg" alt="Pritam Laskar, AI and Automation Specialist, Data Engineer and Industrial Digital Strategist. Automation and dashboards for companies that build and manufacture." width="100%"></a>
+  <a href="https://pritamlaskar.github.io"><img src="assets/v2/hero-industries.svg" alt="Pritam Laskar, AI and Automation Specialist, Data Engineer and Industrial Digital Strategist. Automation and dashboards for companies that make, build and move: manufacturing and industrial, construction and real estate, logistics and transportation." width="100%"></a>
 </p>
 
 <p align="center">
