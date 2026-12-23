@@ -29,7 +29,7 @@
 <br>
 
 <p align="center">
-  <img src="assets/v2/experience-v2.svg" alt="Experience: Crimson Education, Weekday (YC W21), Tesco Ireland, United Nations Volunteers. Client work: RSG, Refrigerated Solutions Group." width="100%">
+  <img src="assets/v2/experience-v3.svg" alt="Experience: Crimson Education, Weekday (YC W21), Tesco Ireland, United Nations Volunteers. Client work: RSG, Refrigerated Solutions Group." width="100%">
 </p>
 
 <br>
