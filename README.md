@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://pritamlaskar.github.io"><img src="assets/industrial/hero-industrial.svg" alt="Pritam Laskar. Technical social content for industrial brands, designed to be accurate. HVAC, refrigeration and industrial." width="100%"></a>
+  <a href="https://pritamlaskar.github.io"><img src="assets/v2/hero-automation.svg" alt="Pritam Laskar, AI and Automation Specialist, Data Engineer and Industrial Digital Strategist. Automation and dashboards for companies that build and manufacture." width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="assets/industrial/stats-industrial.svg" alt="Focus: HVAC and refrigeration. 60+ graphics for RSG, September to November 2026. US, UK and EU timezone overlap." width="100%">
+  <img src="assets/v2/stats-automation.svg" alt="Automation and data: integrations and dashboards. 60+ graphics for RSG, September to November 2026. US, UK and EU timezone overlap." width="100%">
 </p>
 
 <p align="center">
@@ -17,25 +17,25 @@
 <br>
 
 <p align="center">
-  <img src="assets/industrial/disciplines.svg" alt="Four disciplines: industrial graphic designer, prompt engineer, automation specialist, AI and digital strategy." width="100%">
+  <img src="assets/v2/disciplines-v2.svg" alt="AI and automation, data engineering, industrial digital strategy, industrial content design." width="100%">
 </p>
 
 <br>
 
 <p align="center">
-  <img src="assets/industrial/toolkit-full.svg" alt="Toolkit: industrial graphic design, prompt engineering, automation, AI and digital strategy, web design and front end, backend, CMS and e-commerce, data and reporting." width="100%">
+  <img src="assets/v2/toolkit-v2.svg" alt="Toolkit: automation, backend, data and reporting, web design and front end, CMS and e-commerce, prompt engineering, industrial graphic design, AI and digital strategy." width="100%">
 </p>
 
 <br>
 
 <p align="center">
-  <img src="assets/industrial/experience-industrial.svg" alt="Experience: RSG, Crimson Education, Weekday (YC W21), Tesco Ireland, United Nations Volunteers." width="100%">
+  <img src="assets/v2/experience-v2.svg" alt="Experience: Crimson Education, Weekday (YC W21), Tesco Ireland, United Nations Volunteers. Client work: RSG, Refrigerated Solutions Group." width="100%">
 </p>
 
 <br>
 
 <p align="center">
-  <a href="https://calendly.com/itspmlaskar/get-to-know-call"><img src="assets/industrial/cta-industrial.svg" alt="Have a product line to explain? Let's talk. Book a free 15 minute call." width="100%"></a>
+  <a href="https://calendly.com/itspmlaskar/get-to-know-call"><img src="assets/v2/cta-automation.svg" alt="Too many tools, or details to get right? Book a free 15 minute call." width="100%"></a>
 </p>
 
-<p align="center"><sub>Made by hand. Checked by me.</sub></p>
+<p align="center"><sub>Built and checked by me.</sub></p>
